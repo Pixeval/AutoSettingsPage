@@ -8,8 +8,7 @@
     xmlns:fluent="using:FluentIcons.Avalonia"
     xmlns:mc="http://schemas.openxmlformats.org/markup-compatibility/2006"
     xmlns:models="using:AutoSettingsPage.Models"
-    x:DataType="{x:Type models:INumberSettingsEntry,
-                        x:TypeArguments=x:Double}"
+    x:DataType="{x:Type models:INumberSettingsEntry(x:Double)}"
     Description="{Binding Converter={x:Static avalonia:SettingsEntryHelper.DescriptionConverter}}"
     Header="{Binding Header}"
     Tag="{Binding Token}"

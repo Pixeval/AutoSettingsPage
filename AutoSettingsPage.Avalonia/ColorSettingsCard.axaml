@@ -10,8 +10,7 @@
     xmlns:mc="http://schemas.openxmlformats.org/markup-compatibility/2006"
     xmlns:models="using:AutoSettingsPage.Models"
     xmlns:sys="using:System"
-    x:DataType="{x:Type models:ISingleValueSettingsEntry,
-                        x:TypeArguments=sys:UInt32}"
+    x:DataType="{x:Type models:ISingleValueSettingsEntry(sys:UInt32)}"
     Description="{Binding Converter={x:Static avalonia:SettingsEntryHelper.DescriptionConverter}}"
     Header="{Binding Header}"
     Tag="{Binding Token}"

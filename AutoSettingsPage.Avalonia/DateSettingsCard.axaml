@@ -9,8 +9,7 @@
     xmlns:mc="http://schemas.openxmlformats.org/markup-compatibility/2006"
     xmlns:models="using:AutoSettingsPage.Models"
     xmlns:sys="using:System"
-    x:DataType="{x:Type models:ISingleValueSettingsEntry,
-                        x:TypeArguments=sys:DateTime}"
+    x:DataType="{x:Type models:ISingleValueSettingsEntry(sys:DateTime)}"
     Description="{Binding Converter={x:Static avalonia:SettingsEntryHelper.DescriptionConverter}}"
     Header="{Binding Header}"
     Tag="{Binding Token}"
